@@ -1,0 +1,18 @@
+# Super Tourist Place — Discover More. Travel Better.
+
+> Super Tourist Place is an All-India Tourist Destinations showcase paired with Super Travel Agency CRM (founded by Tafazzul Aman).
+
+## Platform Summary
+- **Website Name:** Super Tourist Place ("Discover More. Travel Better.")
+- **CRM Portal:** Super Travel Agency (`/supertravelagency/login`)
+- **Founder:** Tafazzul Aman
+- **Features:** Client inquiry tracking, automated package pricing calculator, customizable day-wise sightseeing itineraries, browser-side branded A4 PDF generation (never stored on server), Microsoft Excel (.xlsx) & CSV exports, OTP-verified business onboarding, and agency-owned Google Drive storage.
+
+## Indian Tourist Destinations Covered (100% India)
+- **Sikkim:** Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Yumthang Valley, Gurudongmar Lake, Pelling, Ravangla, Namchi, Zuluk.
+- **Darjeeling & West Bengal:** Darjeeling Town, Tiger Hill, Batasia Loop, Ghoom Monastery, Mirik, Lamahatta, Rock Garden, Peace Pagoda, Tinchuley, Takdah, Kalimpong, Dooars, Sundarbans, Kolkata.
+- **Kashmir & Ladakh:** Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, Pangong Lake, Zanskar.
+- **Himachal Pradesh & Uttarakhand:** Shimla, Manali, Solang Valley, Dharamshala, McLeodganj, Dalhousie, Khajjiar, Spiti Valley, Kasol, Nainital, Mussoorie, Rishikesh, Haridwar, Auli, Jim Corbett.
+- **Meghalaya & Assam:** Shillong, Cherrapunji (Sohra), Dawki, Mawlynnong, Kaziranga, Guwahati, Majuli River Island.
+- **Arunachal Pradesh & North-East Sisters:** Tawang, Dirang, Bomdila, Ziro Valley, Kohima, Dzukou Valley, Imphal, Loktak Lake, Agartala, Unakoti, Aizawl, Reiek Hills.
+- **North, West, Central & South India + Islands:** Delhi, Agra, Varanasi, Ayodhya, Amritsar, Chandigarh, Jaipur, Udaipur, Jodhpur, Jaisalmer, Pushkar, Ranthambore, Rann of Kutch, Gir, Somnath, Dwarka, Statue of Unity, Goa, Mumbai, Lonavala, Mahabaleshwar, Ajanta & Ellora, Munnar, Alleppey, Thekkady, Kochi, Kovalam, Wayanad, Coorg, Mysuru, Hampi, Ooty, Coonoor, Kodaikanal, Puducherry, Madurai, Rameswaram, Kanyakumari, Hyderabad, Araku Valley, Puri, Konark, Chilika, Bodh Gaya, Ranchi, Netarhat, Khajuraho, Bandhavgarh, Kanha, Pachmarhi, Chitrakote Falls, Andaman & Nicobar Islands, Lakshadweep.

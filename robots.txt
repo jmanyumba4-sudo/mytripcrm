@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /superadmin
+Disallow: /supertravelagency/super-admin
+Disallow: /api/
+
+Sitemap: ./sitemap.xml
