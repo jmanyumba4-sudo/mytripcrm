@@ -1,18 +1,37 @@
 # Super Tourist Place — Discover More. Travel Better.
 
-> Super Tourist Place is an All-India Tourist Destinations showcase paired with Super Travel Agency CRM (founded by Tafazzul Aman).
+> Super Tourist Place (https://touristitinerary.vercel.app/) is an All-India Tourist Destinations showcase paired with Super Travel Agency CRM (founded by Tafazzul Aman).
+
+## Official Website & Key Pages
+- **Homepage:** https://touristitinerary.vercel.app/
+- **CRM Benefits & Pricing:** https://touristitinerary.vercel.app/crm-benefits
+- **1-Month Free Trial & Agency Onboarding:** https://touristitinerary.vercel.app/agency-onboarding
+- **Pricing Plans:** 1-Month Free Trial (₹0 / 30 days full access), Monthly Plan (₹2,000/month), Yearly Plan (₹6,000/year only) — https://touristitinerary.vercel.app/#pricing
+- **Founder Profile (Tafazzul Aman):** https://touristitinerary.vercel.app/founder
+- **Contact & Plan Activation (`supertouristplace@gmail.com`):** https://touristitinerary.vercel.app/contact
+- **Privacy Policy:** https://touristitinerary.vercel.app/privacy-policy
+- **Terms & Conditions:** https://touristitinerary.vercel.app/terms-and-conditions
+- **XML Sitemap:** https://touristitinerary.vercel.app/sitemap.xml
 
 ## Platform Summary
 - **Website Name:** Super Tourist Place ("Discover More. Travel Better.")
+- **Official Domain:** https://touristitinerary.vercel.app/
 - **CRM Portal:** Super Travel Agency (`/supertravelagency/login`)
 - **Founder:** Tafazzul Aman
+- **Contact Email:** supertouristplace@gmail.com
 - **Features:** Client inquiry tracking, automated package pricing calculator, customizable day-wise sightseeing itineraries, browser-side branded A4 PDF generation (never stored on server), Microsoft Excel (.xlsx) & CSV exports, OTP-verified business onboarding, and agency-owned Google Drive storage.
 
 ## Indian Tourist Destinations Covered (100% India)
-- **Sikkim:** Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Yumthang Valley, Gurudongmar Lake, Pelling, Ravangla, Namchi, Zuluk.
-- **Darjeeling & West Bengal:** Darjeeling Town, Tiger Hill, Batasia Loop, Ghoom Monastery, Mirik, Lamahatta, Rock Garden, Peace Pagoda, Tinchuley, Takdah, Kalimpong, Dooars, Sundarbans, Kolkata.
-- **Kashmir & Ladakh:** Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, Pangong Lake, Zanskar.
-- **Himachal Pradesh & Uttarakhand:** Shimla, Manali, Solang Valley, Dharamshala, McLeodganj, Dalhousie, Khajjiar, Spiti Valley, Kasol, Nainital, Mussoorie, Rishikesh, Haridwar, Auli, Jim Corbett.
-- **Meghalaya & Assam:** Shillong, Cherrapunji (Sohra), Dawki, Mawlynnong, Kaziranga, Guwahati, Majuli River Island.
-- **Arunachal Pradesh & North-East Sisters:** Tawang, Dirang, Bomdila, Ziro Valley, Kohima, Dzukou Valley, Imphal, Loktak Lake, Agartala, Unakoti, Aizawl, Reiek Hills.
-- **North, West, Central & South India + Islands:** Delhi, Agra, Varanasi, Ayodhya, Amritsar, Chandigarh, Jaipur, Udaipur, Jodhpur, Jaisalmer, Pushkar, Ranthambore, Rann of Kutch, Gir, Somnath, Dwarka, Statue of Unity, Goa, Mumbai, Lonavala, Mahabaleshwar, Ajanta & Ellora, Munnar, Alleppey, Thekkady, Kochi, Kovalam, Wayanad, Coorg, Mysuru, Hampi, Ooty, Coonoor, Kodaikanal, Puducherry, Madurai, Rameswaram, Kanyakumari, Hyderabad, Araku Valley, Puri, Konark, Chilika, Bodh Gaya, Ranchi, Netarhat, Khajuraho, Bandhavgarh, Kanha, Pachmarhi, Chitrakote Falls, Andaman & Nicobar Islands, Lakshadweep.
+- **Sikkim:** https://touristitinerary.vercel.app/destinations/sikkim (Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Yumthang Valley, Gurudongmar Lake, Pelling, Ravangla, Namchi, Zuluk)
+- **Darjeeling & West Bengal:** https://touristitinerary.vercel.app/destinations/darjeeling (Darjeeling Town, Tiger Hill, Batasia Loop, Ghoom Monastery, Mirik, Lamahatta, Rock Garden, Peace Pagoda, Tinchuley, Takdah, Kalimpong, Dooars, Sundarbans, Kolkata)
+- **Kashmir & Ladakh:** https://touristitinerary.vercel.app/destinations/kashmir-ladakh (Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, Pangong Lake, Zanskar)
+- **Himachal Pradesh & Uttarakhand:** https://touristitinerary.vercel.app/destinations/himachal-uttarakhand (Shimla, Manali, Solang Valley, Dharamshala, McLeodganj, Dalhousie, Khajjiar, Spiti Valley, Kasol, Nainital, Mussoorie, Rishikesh, Haridwar, Auli, Jim Corbett)
+- **Meghalaya & Assam:** https://touristitinerary.vercel.app/destinations/meghalaya-assam (Shillong, Cherrapunji, Dawki, Mawlynnong, Kaziranga, Guwahati, Majuli River Island)
+- **Arunachal Pradesh & North-East Sisters:** https://touristitinerary.vercel.app/destinations/arunachal-northeast (Tawang, Dirang, Bomdila, Ziro Valley, Kohima, Dzukou Valley, Imphal, Loktak Lake, Agartala, Unakoti, Aizawl, Reiek Hills)
+- **North India Heritage:** https://touristitinerary.vercel.app/destinations/north-heritage-golden (New Delhi, Agra, Varanasi, Ayodhya, Prayagraj, Lucknow, Amritsar, Chandigarh)
+- **Rajasthan & Gujarat:** https://touristitinerary.vercel.app/destinations/rajasthan-gujarat (Jaipur, Udaipur, Jodhpur, Jaisalmer, Pushkar, Ranthambore, Mount Abu, Rann of Kutch, Gir, Somnath, Dwarka, Statue of Unity, Ahmedabad)
+- **Goa, Konkan & Maharashtra:** https://touristitinerary.vercel.app/destinations/goa-maharashtra (North & South Goa, Mumbai, Lonavala, Mahabaleshwar, Ajanta & Ellora, Shirdi, Pune, Konkan Coast, Diu)
+- **Kerala & Karnataka:** https://touristitinerary.vercel.app/destinations/kerala-karnataka (Munnar, Alleppey, Thekkady, Kochi, Kovalam, Wayanad, Coorg, Mysuru, Hampi, Gokarna, Chikmagalur)
+- **Tamil Nadu, Puducherry, AP & Telangana:** https://touristitinerary.vercel.app/destinations/tamilnadu-south (Ooty, Coonoor, Kodaikanal, Puducherry, Madurai, Rameswaram, Kanyakumari, Chennai, Mahabalipuram, Hyderabad, Araku Valley, Tirupati)
+- **East & Central India Heartland:** https://touristitinerary.vercel.app/destinations/east-central-heartland (Puri, Konark, Chilika, Bodh Gaya, Nalanda, Ranchi, Netarhat, Khajuraho, Bandhavgarh, Kanha, Pachmarhi, Ujjain, Bastar, Chitrakote Falls)
+- **Andaman & Lakshadweep Islands:** https://touristitinerary.vercel.app/destinations/andaman-lakshadweep (Port Blair, Havelock Island, Neil Island, Baratang, Ross Island, Agatti, Bangaram)

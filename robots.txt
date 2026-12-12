@@ -4,4 +4,4 @@ Disallow: /superadmin
 Disallow: /supertravelagency/super-admin
 Disallow: /api/
 
-Sitemap: ./sitemap.xml
+Sitemap: https://touristitinerary.vercel.app/sitemap.xml
