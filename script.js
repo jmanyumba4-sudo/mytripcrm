@@ -7,8 +7,8 @@
       ? 'https://crm-touristitinerary.vercel.app'
       : '';
 
-  var loginUrl = crmOrigin + '/supertravelagency/login';
-  var registerUrl = crmOrigin + '/supertravelagency/login?tab=register';
+  var loginUrl = crmOrigin + '/login';
+  var registerUrl = crmOrigin + '/login?tab=register';
 
   document.querySelectorAll('[data-crm-login]').forEach(function (el) {
     el.setAttribute('href', loginUrl);
