@@ -1,6 +1,11 @@
 (function () {
   var isFileProtocol = window.location.protocol === 'file:';
-  var crmOrigin = isFileProtocol ? 'http://127.0.0.1:8787' : '';
+  var isLiveVercelLanding = window.location.hostname === 'touristitinerary.vercel.app';
+  var crmOrigin = isFileProtocol
+    ? 'http://127.0.0.1:8787'
+    : isLiveVercelLanding
+      ? 'https://crm-touristitinerary.vercel.app'
+      : '';
 
   var loginUrl = crmOrigin + '/supertravelagency/login';
   var registerUrl = crmOrigin + '/supertravelagency/login?tab=register';
