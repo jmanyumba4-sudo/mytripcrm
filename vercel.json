@@ -4,11 +4,11 @@
   "rewrites": [
     {
       "source": "/destinations/:slug",
-      "destination": "/destination.html"
+      "destination": "/destination"
     },
     {
       "source": "/destinations",
-      "destination": "/destination.html"
+      "destination": "/destination"
     }
   ]
 }
