@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 560" fill="none">
+  <defs>
+    <linearGradient id="bgOnbHero" x1="0" y1="0" x2="840" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#042f2e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="onbShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="840" height="560" fill="url(#bgOnbHero)"/>
+  <circle cx="720" cy="90" r="145" fill="#14b8a6" opacity="0.15"/>
+  <circle cx="110" cy="480" r="120" fill="#2dd4bf" opacity="0.09"/>
+
+  <!-- Main Window -->
+  <rect x="44" y="34" width="752" height="492" rx="22" fill="#ffffff" filter="url(#onbShadow)"/>
+  <rect x="44" y="34" width="752" height="62" rx="22" fill="#f8fafc"/>
+  <rect x="44" y="76" width="752" height="20" fill="#f8fafc"/>
+  <line x1="44" y1="96" x2="796" y2="96" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="76" cy="65" r="6" fill="#f87171"/>
+  <circle cx="96" cy="65" r="6" fill="#fbbf24"/>
+  <circle cx="116" cy="65" r="6" fill="#34d399"/>
+  <text x="142" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">4-Step Travel Agency Onboarding Checklist</text>
+  <rect x="598" y="49" width="174" height="32" rx="16" fill="#ccfbf1"/>
+  <text x="685" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0f766e">1-Month Free Trial</text>
+
+  <!-- Step 1 -->
+  <rect x="70" y="118" width="340" height="148" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="90" y="136" width="74" height="22" rx="11" fill="#0f766e"/>
+  <text x="127" y="151" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">STEP 01</text>
+  <circle cx="380" cy="147" r="12" fill="#dcfce7"/>
+  <path d="M374 147L378 151L386 143" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0f172a">Register Agency Profile</text>
+  <text x="90" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Company Name, Owner Name &amp; Indian City</text>
+  <text x="90" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Select Sikkim, Kashmir, Kerala, Rajasthan...</text>
+  <text x="90" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">✓ Activates 30-Day Full-Access Trial</text>
+
+  <!-- Step 2 -->
+  <rect x="430" y="118" width="340" height="148" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="450" y="136" width="74" height="22" rx="11" fill="#0f766e"/>
+  <text x="487" y="151" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">STEP 02</text>
+  <circle cx="740" cy="147" r="12" fill="#dcfce7"/>
+  <path d="M734 147L738 151L746 143" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0f172a">Dual Email &amp; Mobile OTP</text>
+  <rect x="450" y="200" width="142" height="26" rx="8" fill="#dcfce7"/>
+  <text x="521" y="217" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#166534">Email OTP: Verified</text>
+  <rect x="602" y="200" width="148" height="26" rx="8" fill="#dcfce7"/>
+  <text x="676" y="217" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#166534">Mobile OTP: Verified</text>
+  <text x="450" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">✓ Confirms genuine Indian travel agency</text>
+
+  <!-- Step 3 -->
+  <rect x="70" y="284" width="340" height="148" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <rect x="90" y="302" width="74" height="22" rx="11" fill="#0f766e"/>
+  <text x="127" y="317" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">STEP 03</text>
+  <circle cx="380" cy="313" r="12" fill="#0f766e"/>
+  <path d="M374 313L378 317L386 309" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0f172a">Quick Admin Listing Approval</text>
+  <text x="90" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Super Admin verifies listing &amp; unlocks full CRM</text>
+  <text x="90" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Add staff counselors &amp; role permissions easily</text>
+  <text x="90" y="416" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">✓ Approved Workspace: Active</text>
+
+  <!-- Step 4 -->
+  <rect x="430" y="284" width="340" height="148" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <rect x="450" y="302" width="74" height="22" rx="11" fill="#0f766e"/>
+  <text x="487" y="317" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#ffffff">STEP 04</text>
+  <circle cx="740" cy="313" r="12" fill="#0f766e"/>
+  <path d="M734 313L738 317L746 309" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#0f172a">Upload Logo &amp; Link Drive</text>
+  <text x="450" y="376" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Set company logo &amp; color for A4 PDF quotes</text>
+  <text x="450" y="396" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Attach Google Drive URL for 100% data control</text>
+  <text x="450" y="416" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f766e">✓ Ready to Send Branded Quotes!</text>
+
+  <!-- Bottom Live Strip -->
+  <rect x="70" y="452" width="700" height="52" rx="14" fill="#0f172a"/>
+  <text x="94" y="483" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#5eead4">ALL SET: Quote 124+ Indian Destinations in Chrome or Installable App</text>
+  <rect x="614" y="462" width="138" height="32" rx="9" fill="#14b8a6"/>
+  <text x="683" y="483" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#020617">Start Free Trial →</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bgOtp" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgOtp)"/>
+  <!-- Step cards -->
+  <rect x="64" y="95" width="150" height="260" rx="18" fill="#ffffff"/>
+  <circle cx="139" cy="145" r="24" fill="#ccfbf1"/>
+  <rect x="92" y="190" width="94" height="12" rx="4" fill="#0f172a"/>
+  <rect x="86" y="216" width="106" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="86" y="234" width="96" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="92" y="295" width="94" height="30" rx="8" fill="#0f766e"/>
+
+  <rect x="238" y="95" width="150" height="260" rx="18" fill="#ffffff"/>
+  <circle cx="313" cy="145" r="24" fill="#ccfbf1"/>
+  <rect x="266" y="190" width="94" height="12" rx="4" fill="#0f172a"/>
+  <rect x="262" y="220" width="22" height="28" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="290" y="220" width="22" height="28" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="318" y="220" width="22" height="28" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="346" y="220" width="22" height="28" rx="5" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+  <rect x="266" y="295" width="94" height="30" rx="8" fill="#14b8a6"/>
+
+  <rect x="412" y="95" width="150" height="260" rx="18" fill="#ffffff"/>
+  <circle cx="487" cy="145" r="24" fill="#dcfce7"/>
+  <path d="M477 145 L485 153 L499 137" stroke="#15803d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="440" y="190" width="94" height="12" rx="4" fill="#0f172a"/>
+  <rect x="434" y="216" width="106" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="434" y="234" width="96" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="440" y="295" width="94" height="30" rx="8" fill="#16a34a"/>
+
+  <rect x="586" y="95" width="150" height="260" rx="18" fill="#ffffff"/>
+  <circle cx="661" cy="145" r="24" fill="#ccfbf1"/>
+  <rect x="614" y="190" width="94" height="12" rx="4" fill="#0f172a"/>
+  <rect x="608" y="216" width="106" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="608" y="234" width="96" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="614" y="295" width="94" height="30" rx="8" fill="#0f766e"/>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgPdf" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042f2e"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shPdf" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020617" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgPdf)"/>
+  <!-- A4 PDF Sheet -->
+  <rect x="135" y="30" width="530" height="440" rx="14" fill="#ffffff" filter="url(#shPdf)"/>
+  <!-- Agency Custom Branded Header -->
+  <rect x="135" y="30" width="530" height="82" rx="14" fill="#0f766e"/>
+  <rect x="135" y="96" width="530" height="16" fill="#0f766e"/>
+  <rect x="160" y="46" width="50" height="50" rx="10" fill="#ffffff"/>
+  <path d="M170 84 L182 60 L191 74 L199 64 L203 84 Z" fill="#0f766e"/>
+  <text x="224" y="68" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">YOUR AGENCY NAME</text>
+  <text x="224" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#ccfbf1">Custom Logo, Phone &amp; Brand Colors</text>
+  <rect x="525" y="48" width="118" height="44" rx="8" fill="#134e4a"/>
+  <text x="584" y="67" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#5eead4">TOUR QUOTATION</text>
+  <text x="584" y="83" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#ffffff">QTN-2026-104</text>
+
+  <!-- Destination Photo Strip inside PDF -->
+  <rect x="160" y="130" width="150" height="88" rx="10" fill="#e0f2fe" stroke="#bae6fd"/>
+  <path d="M160 206 L195 162 L225 190 L262 150 L310 206 Z" fill="#0284c7"/>
+  <circle cx="280" cy="150" r="10" fill="#fbbf24"/>
+  <text x="235" y="213" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0369a1">Destination Photo</text>
+
+  <rect x="326" y="130" width="316" height="88" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="342" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0f172a">Client: Rahul Verma • 4 Adults</text>
+  <text x="342" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">5 Nights / 6 Days • Gangtok &amp; Darjeeling</text>
+  <text x="342" y="191" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">Hotel: Deluxe View • Cab: Innova Crysta</text>
+  <text x="342" y="209" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0f766e">Total Package: Rs. 47,000</text>
+
+  <!-- Day-wise Editable Itinerary Rows -->
+  <text x="160" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0f172a">CUSTOMIZABLE DAY-WISE ITINERARY</text>
+  <rect x="160" y="256" width="482" height="36" rx="8" fill="#f0fdfa" stroke="#ccfbf1"/>
+  <text x="174" y="279" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#134e4a">Day 1: NJP / Bagdogra Arrival &amp; Transfer to Gangtok</text>
+
+  <rect x="160" y="300" width="482" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="174" y="323" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Day 2: Tsomgo Lake &amp; Baba Mandir Excursion (Permits)</text>
+
+  <rect x="160" y="344" width="482" height="36" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="174" y="367" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">Day 3: Transfer to Darjeeling • Tiger Hill Sunrise</text>
+
+  <!-- Action Pills -->
+  <rect x="160" y="400" width="215" height="44" rx="10" fill="#16a34a"/>
+  <text x="267" y="427" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">Download &amp; Share WhatsApp</text>
+
+  <rect x="392" y="400" width="140" height="44" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="462" y="427" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Edit Anytime</text>
+
+  <rect x="544" y="400" width="98" height="44" rx="10" fill="#ecfdf5" stroke="#86efac"/>
+  <text x="593" y="427" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#166534">A4 Ready</text>
+</svg>

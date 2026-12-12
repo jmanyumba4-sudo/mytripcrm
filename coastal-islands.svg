@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="230" fill="url(#sky)"/>
+  <circle cx="480" cy="120" r="42" fill="#fef08a" opacity="0.9"/>
+  <rect y="205" width="640" height="155" fill="url(#sea)"/>
+  <path d="M0 245 Q160 232 320 246 T640 242 L640 260 Q480 250 320 262 T0 258 Z" fill="#ffffff" opacity="0.22"/>
+  <path d="M0 295 Q180 278 360 302 T640 295 L640 360 L0 360 Z" fill="#f59e0b" opacity="0.88"/>
+  <path d="M0 315 Q200 296 420 322 T640 318 L640 360 L0 360 Z" fill="#d97706" opacity="0.75"/>
+  <!-- Palm trees -->
+  <path d="M95 320 Q105 230 120 155" stroke="#0f172a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M120 155 Q70 130 45 162 M120 155 Q85 112 115 95 M120 155 Q155 118 182 145 M120 155 Q162 152 175 182 M120 155 Q82 162 65 190" stroke="#064e3b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M165 325 Q160 265 148 215" stroke="#0f172a" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M148 215 Q115 195 95 220 M148 215 Q130 180 155 170 M148 215 Q180 190 198 215" stroke="#065f46" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

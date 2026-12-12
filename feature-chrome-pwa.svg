@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgPwa" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+    <filter id="shPwa" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#020617" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgPwa)"/>
+
+  <!-- Desktop Chrome Browser Frame -->
+  <rect x="52" y="54" width="510" height="360" rx="16" fill="#ffffff" filter="url(#shPwa)"/>
+  <rect x="52" y="54" width="510" height="46" rx="16" fill="#0f172a"/>
+  <rect x="52" y="84" width="510" height="16" fill="#0f172a"/>
+  <circle cx="80" cy="77" r="6" fill="#ef4444"/>
+  <circle cx="100" cy="77" r="6" fill="#f59e0b"/>
+  <circle cx="120" cy="77" r="6" fill="#22c55e"/>
+  <rect x="148" y="65" width="250" height="24" rx="12" fill="#1e293b"/>
+  <text x="166" y="81" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">supertravelagency.workers.dev</text>
+  <rect x="412" y="65" width="132" height="24" rx="12" fill="#14b8a6"/>
+  <text x="478" y="81" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#020617">⬇ Install App (PWA)</text>
+
+  <!-- Desktop App Content -->
+  <rect x="74" y="118" width="120" height="272" rx="10" fill="#0f766e"/>
+  <text x="90" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#ffffff">CRM Menu</text>
+  <rect x="86" y="164" width="96" height="24" rx="6" fill="#14b8a6"/>
+  <text x="94" y="180" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#020617">Dashboard</text>
+  <text x="94" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ccfbf1">New Inquiry</text>
+  <text x="94" y="236" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ccfbf1">Quotations</text>
+  <text x="94" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ccfbf1">Destinations</text>
+  <text x="94" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#ccfbf1">Google Drive</text>
+
+  <rect x="210" y="118" width="330" height="72" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="228" y="146" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">Runs Smoothly in Google Chrome</text>
+  <text x="228" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#0f766e">Zero server subscription fees • Fast edge speed</text>
+
+  <rect x="210" y="206" width="158" height="84" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="226" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f766e">142</text>
+  <text x="226" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Active Quotes</text>
+
+  <rect x="382" y="206" width="158" height="84" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="398" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">98%</text>
+  <text x="398" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">PDF Instant Ready</text>
+
+  <rect x="210" y="306" width="330" height="84" rx="10" fill="#0f172a"/>
+  <text x="228" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#5eead4">Cloudflare Workers + D1 Edge Architecture</text>
+  <text x="228" y="364" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#cbd5e1">Desktop + Laptop + Mobile ready anytime</text>
+
+  <!-- Mobile Phone PWA Frame -->
+  <rect x="580" y="120" width="170" height="330" rx="24" fill="#0f172a" stroke="#5eead4" stroke-width="3" filter="url(#shPwa)"/>
+  <rect x="594" y="144" width="142" height="282" rx="14" fill="#ffffff"/>
+  <rect x="594" y="144" width="142" height="44" rx="14" fill="#0f766e"/>
+  <rect x="594" y="174" width="142" height="14" fill="#0f766e"/>
+  <text x="665" y="171" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#ffffff">Mobile PWA</text>
+  <rect x="608" y="204" width="114" height="52" rx="8" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="665" y="227" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#0f766e">Quick Quote</text>
+  <text x="665" y="244" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#475569">On The Go</text>
+  <rect x="608" y="270" width="114" height="46" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="665" y="297" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Share WhatsApp</text>
+  <rect x="608" y="330" width="114" height="36" rx="8" fill="#14b8a6"/>
+  <text x="665" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#020617">Install Free</text>
+</svg>

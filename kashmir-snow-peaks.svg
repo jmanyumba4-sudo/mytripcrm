@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="skyKashmir" x1="0" y1="0" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="lakeDal" x1="0" y1="290" x2="0" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#skyKashmir)"/>
+  <circle cx="635" cy="95" r="42" fill="#fef08a"/>
+  <!-- Snow peaks -->
+  <path d="M0 295 L130 145 L245 235 L395 105 L540 245 L670 135 L800 265 L800 295 Z" fill="#1e293b"/>
+  <path d="M130 145 L170 190 L130 178 L96 192 Z" fill="#ffffff"/>
+  <path d="M395 105 L455 170 L405 152 L352 174 Z" fill="#ffffff"/>
+  <path d="M670 135 L720 185 L670 172 L624 188 Z" fill="#ffffff"/>
+  <!-- Dal Lake reflection & Shikara boat -->
+  <rect x="0" y="295" width="800" height="155" fill="url(#lakeDal)"/>
+  <path d="M250 365 Q360 392 490 360 L465 378 L272 378 Z" fill="#78350f"/>
+  <path d="M315 366 L315 330 L405 330 L412 364 Z" fill="#fef3c7"/>
+  <path d="M310 330 L360 315 L410 330 Z" fill="#b91c1c"/>
+</svg>

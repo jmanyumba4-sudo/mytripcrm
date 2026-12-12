@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="230" fill="url(#mist)"/>
+  <circle cx="155" cy="95" r="36" fill="#ecfdf5" opacity="0.75"/>
+  <!-- Lush Rolling Western Ghats / Forest Hills -->
+  <path d="M0 190 Q120 115 260 175 T520 155 T640 185 L640 235 L0 235 Z" fill="#047857"/>
+  <path d="M0 215 Q170 155 340 205 T640 190 L640 245 L0 245 Z" fill="#065f46"/>
+  <!-- Calm Backwaters Lagoon -->
+  <rect y="228" width="640" height="132" fill="url(#water)"/>
+  <path d="M60 270 H230 M320 295 H520 M140 322 H410" stroke="#6ee7b7" stroke-width="3" opacity="0.45" stroke-linecap="round"/>
+  <!-- Traditional Houseboat Silhouette -->
+  <path d="M350 268 L510 268 L492 288 L368 288 Z" fill="#1e293b"/>
+  <path d="M380 268 Q430 228 482 268 Z" fill="#92400e"/>
+  <rect x="415" y="246" width="32" height="14" rx="2" fill="#fde68a" opacity="0.85"/>
+  <!-- Foreground Palms -->
+  <path d="M65 360 Q75 260 92 175" stroke="#022c22" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M92 175 Q45 155 25 182 M92 175 Q65 132 95 115 M92 175 Q132 140 155 168 M92 175 Q135 178 145 202" stroke="#022c22" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>
