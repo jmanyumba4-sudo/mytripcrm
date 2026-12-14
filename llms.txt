@@ -16,10 +16,14 @@
 ## Platform Summary
 - **Website Name:** Super Tourist Place ("Discover More. Travel Better.")
 - **Official Domain:** https://touristitinerary.vercel.app/
-- **CRM Portal:** Super Travel Agency (`/supertravelagency/login`)
+- **CRM Portal:** Super Travel Agency (https://crm-touristitinerary.vercel.app/login)
 - **Founder:** Tafazzul Aman
 - **Contact Email:** supertouristplace@gmail.com
-- **Features:** Client inquiry tracking, automated package pricing calculator, customizable day-wise sightseeing itineraries, browser-side branded A4 PDF generation (never stored on server), Microsoft Excel (.xlsx) & CSV exports, OTP-verified business onboarding, and agency-owned Google Drive storage.
+- **Core Travel Agency CRM Capabilities:** Client WhatsApp Business integration (direct quote & voucher dispatch), 24+ selectable branded A4 PDF quotation templates with agency logo, reusable Saved Custom Tour Itineraries builder, Monthly & Yearly Revenue analytics, Staff Revenue Share & Incentive Payout tracking with shareable slips, Confirmed Tour auto-dispatch messages to Hotels (check-in/out dates) & Drivers (duty dates), GST Tax Invoices with CGST/SGST vs IGST & Monthly GST Payable tracker, Excel (.xlsx)/CSV export, and agency-owned Google Drive storage.
+
+## State-Wise Indian Travel Agency CRM Pages
+Serving tour operators & DMCs across every Indian state & UT:
+- Maharashtra (`/crm-states/maharashtra`), Delhi NCR (`/crm-states/delhi-ncr`), West Bengal (`/crm-states/west-bengal`), Sikkim (`/crm-states/sikkim`), Rajasthan (`/crm-states/rajasthan`), Gujarat (`/crm-states/gujarat`), Uttar Pradesh (`/crm-states/uttar-pradesh`), Punjab (`/crm-states/punjab`), Haryana (`/crm-states/haryana`), Himachal Pradesh (`/crm-states/himachal-pradesh`), Uttarakhand (`/crm-states/uttarakhand`), Jammu & Kashmir (`/crm-states/jammu-kashmir`), Ladakh (`/crm-states/ladakh`), Goa (`/crm-states/goa`), Karnataka (`/crm-states/karnataka`), Kerala (`/crm-states/kerala`), Tamil Nadu (`/crm-states/tamil-nadu`), Telangana (`/crm-states/telangana`), Andhra Pradesh (`/crm-states/andhra-pradesh`), Assam (`/crm-states/assam`), Meghalaya (`/crm-states/meghalaya`), Arunachal Pradesh (`/crm-states/arunachal-pradesh`), Odisha (`/crm-states/odisha`), Madhya Pradesh (`/crm-states/madhya-pradesh`), Bihar (`/crm-states/bihar`), Jharkhand (`/crm-states/jharkhand`), Chhattisgarh (`/crm-states/chhattisgarh`), Chandigarh (`/crm-states/chandigarh`), Andaman & Nicobar (`/crm-states/andaman-nicobar`).
 
 ## Indian Tourist Destinations Covered (100% India)
 - **Sikkim:** https://touristitinerary.vercel.app/destinations/sikkim (Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Yumthang Valley, Gurudongmar Lake, Pelling, Ravangla, Namchi, Zuluk)
