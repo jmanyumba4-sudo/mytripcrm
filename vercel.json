@@ -1,14 +1,8 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/destinations/:slug",
-      "destination": "/destination"
-    },
-    {
-      "source": "/destinations",
-      "destination": "/destination"
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }

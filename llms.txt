@@ -1,10 +1,10 @@
 # Super Tourist Place — Discover More. Travel Better.
 
-> Super Tourist Place (https://touristitinerary.vercel.app/) is an All-India Tourist Destinations showcase paired with Super Travel Agency CRM (founded by Tafazzul Aman).
+> Super Tourist Place (https://touristitinerary.vercel.app/) is an All-India Tourist Destinations showcase and Travel Agency Quotation CRM (portal: Super Travel Agency) founded by Tafazzul Aman.
 
 ## Official Website & Key Pages
 - **Homepage:** https://touristitinerary.vercel.app/
-- **CRM Benefits & Pricing:** https://touristitinerary.vercel.app/crm-benefits
+- **CRM Benefits:** https://touristitinerary.vercel.app/crm-benefits
 - **1-Month Free Trial & Agency Onboarding:** https://touristitinerary.vercel.app/agency-onboarding
 - **Pricing Plans:** 1-Month Free Trial (₹0 / 30 days full access), Monthly Plan (₹2,000/month), Yearly Plan (₹6,000/year only) — https://touristitinerary.vercel.app/#pricing
 - **Founder Profile (Tafazzul Aman):** https://touristitinerary.vercel.app/founder
@@ -13,29 +13,27 @@
 - **Terms & Conditions:** https://touristitinerary.vercel.app/terms-and-conditions
 - **XML Sitemap:** https://touristitinerary.vercel.app/sitemap.xml
 
-## Platform Summary
+## Platform Overview
 - **Website Name:** Super Tourist Place ("Discover More. Travel Better.")
-- **Official Domain:** https://touristitinerary.vercel.app/
-- **CRM Portal:** Super Travel Agency (https://crm-touristitinerary.vercel.app/login)
+- **Official URL:** https://touristitinerary.vercel.app/
+- **CRM Portal Name:** Super Travel Agency (`/supertravelagency/login`)
 - **Founder:** Tafazzul Aman
 - **Contact Email:** supertouristplace@gmail.com
-- **Core Travel Agency CRM Capabilities:** Client WhatsApp Business integration (direct quote & voucher dispatch), 24+ selectable branded A4 PDF quotation templates with agency logo, reusable Saved Custom Tour Itineraries builder, Monthly & Yearly Revenue analytics, Staff Revenue Share & Incentive Payout tracking with shareable slips, Confirmed Tour auto-dispatch messages to Hotels (check-in/out dates) & Drivers (duty dates), GST Tax Invoices with CGST/SGST vs IGST & Monthly GST Payable tracker, Excel (.xlsx)/CSV export, and agency-owned Google Drive storage.
-
-## State-Wise Indian Travel Agency CRM Pages
-Serving tour operators & DMCs across every Indian state & UT:
-- Maharashtra (`/crm-states/maharashtra`), Delhi NCR (`/crm-states/delhi-ncr`), West Bengal (`/crm-states/west-bengal`), Sikkim (`/crm-states/sikkim`), Rajasthan (`/crm-states/rajasthan`), Gujarat (`/crm-states/gujarat`), Uttar Pradesh (`/crm-states/uttar-pradesh`), Punjab (`/crm-states/punjab`), Haryana (`/crm-states/haryana`), Himachal Pradesh (`/crm-states/himachal-pradesh`), Uttarakhand (`/crm-states/uttarakhand`), Jammu & Kashmir (`/crm-states/jammu-kashmir`), Ladakh (`/crm-states/ladakh`), Goa (`/crm-states/goa`), Karnataka (`/crm-states/karnataka`), Kerala (`/crm-states/kerala`), Tamil Nadu (`/crm-states/tamil-nadu`), Telangana (`/crm-states/telangana`), Andhra Pradesh (`/crm-states/andhra-pradesh`), Assam (`/crm-states/assam`), Meghalaya (`/crm-states/meghalaya`), Arunachal Pradesh (`/crm-states/arunachal-pradesh`), Odisha (`/crm-states/odisha`), Madhya Pradesh (`/crm-states/madhya-pradesh`), Bihar (`/crm-states/bihar`), Jharkhand (`/crm-states/jharkhand`), Chhattisgarh (`/crm-states/chhattisgarh`), Chandigarh (`/crm-states/chandigarh`), Andaman & Nicobar (`/crm-states/andaman-nicobar`).
+- **Primary Audience:** Indian travel agencies, tour operators, and DMC teams.
+- **Core Capabilities:** Client inquiry tracking, automated package pricing calculator, customizable day-wise sightseeing itineraries, browser-side branded A4 PDF quotation generation (never stored on server), Microsoft Excel (.xlsx) & CSV exports, and company-owned Google Drive backup integration.
+- **Availability:** Runs in Google Chrome and is installable as a Progressive Web App (PWA) on Desktop & Android.
 
 ## Indian Tourist Destinations Covered (100% India)
-- **Sikkim:** https://touristitinerary.vercel.app/destinations/sikkim (Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Yumthang Valley, Gurudongmar Lake, Pelling, Ravangla, Namchi, Zuluk)
-- **Darjeeling & West Bengal:** https://touristitinerary.vercel.app/destinations/darjeeling (Darjeeling Town, Tiger Hill, Batasia Loop, Ghoom Monastery, Mirik, Lamahatta, Rock Garden, Peace Pagoda, Tinchuley, Takdah, Kalimpong, Dooars, Sundarbans, Kolkata)
-- **Kashmir & Ladakh:** https://touristitinerary.vercel.app/destinations/kashmir-ladakh (Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, Pangong Lake, Zanskar)
-- **Himachal Pradesh & Uttarakhand:** https://touristitinerary.vercel.app/destinations/himachal-uttarakhand (Shimla, Manali, Solang Valley, Dharamshala, McLeodganj, Dalhousie, Khajjiar, Spiti Valley, Kasol, Nainital, Mussoorie, Rishikesh, Haridwar, Auli, Jim Corbett)
-- **Meghalaya & Assam:** https://touristitinerary.vercel.app/destinations/meghalaya-assam (Shillong, Cherrapunji, Dawki, Mawlynnong, Kaziranga, Guwahati, Majuli River Island)
-- **Arunachal Pradesh & North-East Sisters:** https://touristitinerary.vercel.app/destinations/arunachal-northeast (Tawang, Dirang, Bomdila, Ziro Valley, Kohima, Dzukou Valley, Imphal, Loktak Lake, Agartala, Unakoti, Aizawl, Reiek Hills)
-- **North India Heritage:** https://touristitinerary.vercel.app/destinations/north-heritage-golden (New Delhi, Agra, Varanasi, Ayodhya, Prayagraj, Lucknow, Amritsar, Chandigarh)
-- **Rajasthan & Gujarat:** https://touristitinerary.vercel.app/destinations/rajasthan-gujarat (Jaipur, Udaipur, Jodhpur, Jaisalmer, Pushkar, Ranthambore, Mount Abu, Rann of Kutch, Gir, Somnath, Dwarka, Statue of Unity, Ahmedabad)
-- **Goa, Konkan & Maharashtra:** https://touristitinerary.vercel.app/destinations/goa-maharashtra (North & South Goa, Mumbai, Lonavala, Mahabaleshwar, Ajanta & Ellora, Shirdi, Pune, Konkan Coast, Diu)
-- **Kerala & Karnataka:** https://touristitinerary.vercel.app/destinations/kerala-karnataka (Munnar, Alleppey, Thekkady, Kochi, Kovalam, Wayanad, Coorg, Mysuru, Hampi, Gokarna, Chikmagalur)
-- **Tamil Nadu, Puducherry, AP & Telangana:** https://touristitinerary.vercel.app/destinations/tamilnadu-south (Ooty, Coonoor, Kodaikanal, Puducherry, Madurai, Rameswaram, Kanyakumari, Chennai, Mahabalipuram, Hyderabad, Araku Valley, Tirupati)
-- **East & Central India Heartland:** https://touristitinerary.vercel.app/destinations/east-central-heartland (Puri, Konark, Chilika, Bodh Gaya, Nalanda, Ranchi, Netarhat, Khajuraho, Bandhavgarh, Kanha, Pachmarhi, Ujjain, Bastar, Chitrakote Falls)
-- **Andaman & Lakshadweep Islands:** https://touristitinerary.vercel.app/destinations/andaman-lakshadweep (Port Blair, Havelock Island, Neil Island, Baratang, Ross Island, Agatti, Bangaram)
+- **Sikkim:** https://touristitinerary.vercel.app/destinations/sikkim
+- **Darjeeling & West Bengal:** https://touristitinerary.vercel.app/destinations/darjeeling
+- **Kashmir & Ladakh:** https://touristitinerary.vercel.app/destinations/kashmir-ladakh
+- **Himachal Pradesh & Uttarakhand:** https://touristitinerary.vercel.app/destinations/himachal-uttarakhand
+- **Meghalaya & Assam:** https://touristitinerary.vercel.app/destinations/meghalaya-assam
+- **Arunachal Pradesh & North-East Sisters:** https://touristitinerary.vercel.app/destinations/arunachal-northeast
+- **North India Heritage:** https://touristitinerary.vercel.app/destinations/north-heritage-golden
+- **Rajasthan & Gujarat:** https://touristitinerary.vercel.app/destinations/rajasthan-gujarat
+- **Goa, Konkan & Maharashtra:** https://touristitinerary.vercel.app/destinations/goa-maharashtra
+- **Kerala & Karnataka:** https://touristitinerary.vercel.app/destinations/kerala-karnataka
+- **Tamil Nadu, Puducherry, AP & Telangana:** https://touristitinerary.vercel.app/destinations/tamilnadu-south
+- **East & Central India Heartland:** https://touristitinerary.vercel.app/destinations/east-central-heartland
+- **Andaman & Lakshadweep Islands:** https://touristitinerary.vercel.app/destinations/andaman-lakshadweep
