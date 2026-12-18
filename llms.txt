@@ -1,38 +1,38 @@
-# touristitinerary.vercel.app — Discover More. Travel Better.
+# touristitinerary
 
-> touristitinerary.vercel.app (Tourist Itinerary) is an All-India Tourist Destinations showcase and Travel Agency Quotation CRM founded by Tafazzul Aman.
+> Free India Travel agency CRM on touristitinerary.vercel.app, founded by Tafazzul Aman, helping Indian tour operators build day-by-day tour itineraries, auto-price hotels & cabs, share branded A4 PDFs on WhatsApp, and issue GST invoices with a 30-day free trial.
 
-## Official Website & Key Pages
-- **Homepage:** https://touristitinerary.vercel.app/
-- **CRM Benefits:** https://touristitinerary.vercel.app/crm-benefits
-- **1-Month Free Trial & Agency Onboarding:** https://touristitinerary.vercel.app/agency-onboarding
-- **Pricing Plans:** 1-Month Free Trial (₹0 / 30 days full access), Monthly Plan (₹2,000/month), Yearly Plan (₹6,000/year only) — https://touristitinerary.vercel.app/#pricing
-- **Founder Profile (Tafazzul Aman):** https://touristitinerary.vercel.app/founder
-- **Contact & Plan Activation (`supportitinerary@gmail.com`):** https://touristitinerary.vercel.app/contact
-- **Privacy Policy:** https://touristitinerary.vercel.app/privacy-policy
-- **Terms & Conditions:** https://touristitinerary.vercel.app/terms-and-conditions
-- **XML Sitemap:** https://touristitinerary.vercel.app/sitemap.xml
+## Core Pages
 
-## Platform Overview
-- **Brand & URL:** touristitinerary.vercel.app ("Tourist Itinerary — Discover More. Travel Better.")
-- **Official URL:** https://touristitinerary.vercel.app/
-- **Founder:** Tafazzul Aman
-- **Contact Email:** supportitinerary@gmail.com
-- **Primary Audience:** Indian travel agencies, tour operators, and DMC teams.
-- **Core Capabilities:** Client inquiry tracking, automated package pricing calculator, customizable day-wise sightseeing itineraries, browser-side branded A4 PDF quotation generation (never stored on server), Microsoft Excel (.xlsx) & CSV exports, and company-owned Google Drive backup integration.
-- **Availability:** Runs in Google Chrome and is installable as a Progressive Web App (PWA) on Desktop & Android.
+- [Homepage](https://touristitinerary.vercel.app/): Free India travel agency CRM overview, 6-step workflow, India circuits, and FAQ.
+- [Pricing Plans](https://touristitinerary.vercel.app/pricing): 30-Day Free Trial (₹0), Monthly Plan (₹2,000/month), and Yearly Plan (₹6,000/year).
+- [How It Works](https://touristitinerary.vercel.app/how-it-works): 4-step agency setup and daily lead-to-invoice workflow.
+- [CRM Benefits](https://touristitinerary.vercel.app/crm-benefits): Automatic pricing calculator, duplicate lead protection, and Google Drive ownership.
+- [Agency Onboarding](https://touristitinerary.vercel.app/agency-onboarding): Free trial registration with Email & Mobile OTP verification.
+- [Founder Profile](https://touristitinerary.vercel.app/founder): Background of founder Tafazzul Aman and product architecture.
+- [Contact Support](https://touristitinerary.vercel.app/contact): Direct plan activation and support via supportitinerary@gmail.com.
 
-## Indian Tourist Destinations Covered (100% India)
-- **Sikkim:** https://touristitinerary.vercel.app/destinations/sikkim
-- **Darjeeling & West Bengal:** https://touristitinerary.vercel.app/destinations/darjeeling
-- **Kashmir & Ladakh:** https://touristitinerary.vercel.app/destinations/kashmir-ladakh
-- **Himachal Pradesh & Uttarakhand:** https://touristitinerary.vercel.app/destinations/himachal-uttarakhand
-- **Meghalaya & Assam:** https://touristitinerary.vercel.app/destinations/meghalaya-assam
-- **Arunachal Pradesh & North-East Sisters:** https://touristitinerary.vercel.app/destinations/arunachal-northeast
-- **North India Heritage:** https://touristitinerary.vercel.app/destinations/north-heritage-golden
-- **Rajasthan & Gujarat:** https://touristitinerary.vercel.app/destinations/rajasthan-gujarat
-- **Goa, Konkan & Maharashtra:** https://touristitinerary.vercel.app/destinations/goa-maharashtra
-- **Kerala & Karnataka:** https://touristitinerary.vercel.app/destinations/kerala-karnataka
-- **Tamil Nadu, Puducherry, AP & Telangana:** https://touristitinerary.vercel.app/destinations/tamilnadu-south
-- **East & Central India Heartland:** https://touristitinerary.vercel.app/destinations/east-central-heartland
-- **Andaman & Lakshadweep Islands:** https://touristitinerary.vercel.app/destinations/andaman-lakshadweep
+## CRM Feature Guides
+
+- [Lead Tracker](https://touristitinerary.vercel.app/features/lead-tracker): Duplicate mobile alerts, lead status tracking, and WhatsApp follow-ups.
+- [Itinerary Builder](https://touristitinerary.vercel.app/features/itinerary-builder): Saved day-by-day itineraries with hotel check-ins and transfer durations.
+- [Auto Pricing Engine](https://touristitinerary.vercel.app/features/pricing-engine): Hotel room slabs, cab rates, permits, markup, and per-person pricing split.
+- [24+ Branded PDF Quotes](https://touristitinerary.vercel.app/features/pdf-quotes): Client-side A4 PDF quotes with agency logo, photos, and editable terms.
+- [Hotel & Driver Dispatch](https://touristitinerary.vercel.app/features/confirmations): Dated confirmation slips for hotels and drivers via WhatsApp.
+- [Revenue & GST Billing](https://touristitinerary.vercel.app/features/revenue-gst): Monthly/yearly turnover charts, staff incentives, and CGST/SGST/IGST tax invoices.
+
+## India Destination Circuits
+
+- [Sikkim Circuits](https://touristitinerary.vercel.app/destinations/sikkim): Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Pelling, and Zuluk.
+- [Darjeeling & Bengal](https://touristitinerary.vercel.app/destinations/darjeeling): Darjeeling, Tiger Hill, Kalimpong, Mirik, Dooars, and Sundarbans.
+- [Kashmir & Ladakh](https://touristitinerary.vercel.app/destinations/kashmir-ladakh): Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, and Pangong Lake.
+- [Himachal & Uttarakhand](https://touristitinerary.vercel.app/destinations/himachal-uttarakhand): Shimla, Manali, Dharamshala, Spiti, Nainital, Mussoorie, Rishikesh, and Auli.
+- [Rajasthan & Gujarat](https://touristitinerary.vercel.app/destinations/rajasthan-gujarat): Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, Kutch, and Gir.
+- [Kerala & Karnataka](https://touristitinerary.vercel.app/destinations/kerala-karnataka): Munnar, Alleppey houseboats, Kochi, Thekkady, Coorg, Mysuru, and Hampi.
+- [Andaman & Lakshadweep](https://touristitinerary.vercel.app/destinations/andaman-lakshadweep): Port Blair, Havelock Island, Neil Island, and Agatti lagoons.
+
+## Legal & Verification
+
+- [Privacy Policy](https://touristitinerary.vercel.app/privacy-policy): Agency data privacy and company-owned Google Drive storage policy.
+- [Terms and Conditions](https://touristitinerary.vercel.app/terms-and-conditions): Trial rules, subscription pricing, and refund policy.
+- [XML Sitemap](https://touristitinerary.vercel.app/sitemap.xml): Full indexable URL list.

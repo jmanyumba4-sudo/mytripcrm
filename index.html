@@ -4,39 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f766e" />
-    <title>touristitinerary.vercel.app — India Travel CRM App</title>
+    <title>Free India Travel agency CRM | touristitinerary</title>
     <meta
       name="description"
-      content="Create tour itineraries, hotel &amp; cab quotes, branded PDFs, and GST invoices in 2 minutes on touristitinerary.vercel.app CRM. 30-day free trial."
+      content="Free India travel agency CRM on touristitinerary. Build tour itineraries, send WhatsApp PDF quotes &amp; GST invoices in 2 mins. 30-day free trial."
     />
     <meta
       name="keywords"
-      content="touristitinerary.vercel.app, Tourist Itinerary, travel agency CRM India, tour quotation software India, itinerary PDF generator, WhatsApp travel CRM, GST invoice software"
+      content="Free India travel agency CRM, touristitinerary, touristitinerary.vercel.app, tour itineraries, WhatsApp PDF quotes, GST invoices, Indian tour operator CRM"
     />
     <meta name="author" content="Tafazzul Aman" />
     <meta name="robots" content="index, follow" />
     <meta name="geo.region" content="IN" />
     <meta name="geo.placename" content="India" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="touristitinerary.vercel.app" />
+    <meta property="og:site_name" content="touristitinerary" />
     <meta property="og:url" content="https://touristitinerary.vercel.app/" />
     <meta
       property="og:title"
-      content="touristitinerary.vercel.app — India Travel CRM App"
+      content="Free India Travel agency CRM | touristitinerary"
     />
     <meta
       property="og:description"
-      content="Create tour itineraries, hotel &amp; cab quotes, branded PDFs, and GST invoices in 2 minutes on touristitinerary.vercel.app CRM. 30-day free trial."
+      content="Free India travel agency CRM on touristitinerary. Build tour itineraries, send WhatsApp PDF quotes &amp; GST invoices in 2 mins. 30-day free trial."
     />
     <meta property="og:image" content="https://touristitinerary.vercel.app/images/destinations/gangtok.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="touristitinerary.vercel.app — India Travel CRM App" />
+    <meta name="twitter:title" content="Free India Travel agency CRM | touristitinerary" />
     <meta
       name="twitter:description"
-      content="Create tour itineraries, hotel &amp; cab quotes, branded PDFs, and GST invoices in 2 minutes on touristitinerary.vercel.app CRM. 30-day free trial."
+      content="Free India travel agency CRM on touristitinerary. Build tour itineraries, send WhatsApp PDF quotes &amp; GST invoices in 2 mins. 30-day free trial."
     />
     <meta name="twitter:image" content="https://touristitinerary.vercel.app/images/destinations/gangtok.jpg" />
     <link rel="canonical" href="https://touristitinerary.vercel.app/" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/png" href="/images/tourist-itinerary-logo.png" />
     <link rel="preload" as="image" href="/images/tourist-itinerary-logo.png" fetchpriority="high" />
@@ -68,14 +69,21 @@
           {
             "@type": "Organization",
             "@id": "https://touristitinerary.vercel.app/#organization",
-            "name": "touristitinerary.vercel.app",
-            "alternateName": "Tourist Itinerary",
+            "name": "touristitinerary",
+            "alternateName": ["touristitinerary.vercel.app", "Tourist Itinerary CRM"],
             "url": "https://touristitinerary.vercel.app/",
+            "sameAs": [
+              "https://crm-touristitinerary.vercel.app",
+              "https://touristitinerary.vercel.app/founder",
+              "https://touristitinerary.vercel.app/pricing"
+            ],
             "logo": "https://touristitinerary.vercel.app/images/tourist-itinerary-logo.png",
             "email": "supportitinerary@gmail.com",
             "founder": {
               "@type": "Person",
-              "name": "Tafazzul Aman"
+              "name": "Tafazzul Aman",
+              "jobTitle": "Founder & Product Architect",
+              "url": "https://touristitinerary.vercel.app/founder"
             },
             "contactPoint": {
               "@type": "ContactPoint",
@@ -132,17 +140,157 @@
               { "@type": "Offer", "name": "Yearly Plan", "price": "6000", "priceCurrency": "INR" }
             ],
             "areaServed": ["India"],
-            "description": "Create tour itineraries, hotel & cab quotes, branded PDFs, and GST invoices in 2 minutes on touristitinerary.vercel.app CRM."
+            "description": "Free India travel agency CRM on touristitinerary. Build tour itineraries, send WhatsApp PDF quotes & GST invoices in 2 mins."
           }
         ]
       }
     </script>
-    <script type="module" crossorigin src="/assets/index-DFxl34n-.js"></script>
+    <style>
+      *,*::before,*::after{box-sizing:border-box}
+      body{margin:0;background:#FBF8F3;color:#10282B;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+      .ti-shell{max-width:1200px;margin:0 auto;padding:0 20px}
+      .ti-hdr{background:#FFFFFF;border-bottom:1px solid #E6DFD2;padding:14px 20px}
+      .ti-hdr-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+      .ti-nav{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;font-weight:600}
+      .ti-nav a,.ti-ftr a{color:#10282B;text-decoration:none}
+      .ti-hero{padding:48px 20px;display:grid;gap:28px}
+      .ti-pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #D9D2C5;color:#0B6B6A;font-size:13px;font-weight:600}
+      .ti-h1{font-family:'Space Grotesk','Inter',sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.12;margin:12px 0;color:#10282B}
+      .ti-accent{color:#0B6B6A;display:block}
+      .ti-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+      .ti-btn-pri{display:inline-block;background:#0B6B6A;color:#FFFFFF;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none}
+      .ti-btn-sec{display:inline-block;background:#FFFFFF;color:#10282B;border:1.5px solid #10282B;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none}
+      .ti-sec{padding:40px 20px;max-width:1200px;margin:0 auto}
+      .ti-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+      .ti-card{background:#FFFFFF;border:1px solid #E6DFD2;border-radius:16px;padding:20px}
+      .ti-ftr{background:#10282B;color:#FFFFFF;padding:40px 20px}
+      .ti-ftr a{color:#C9DADB}
+    </style>
+    <script type="module" crossorigin src="/assets/index-BbEIFQSV.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-vendor-BDcz1qbS.js">
-    <link rel="modulepreload" crossorigin href="/assets/icons-Czs8boOU.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DEfXuQR3.css">
+    <link rel="modulepreload" crossorigin href="/assets/icons-szAtxLBp.js">
+    <link rel="preload" as="style" crossorigin href="/assets/index-DEMGnV-V.css" />
+    <link rel="stylesheet" crossorigin href="/assets/index-DEMGnV-V.css" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" crossorigin href="/assets/index-DEMGnV-V.css" /></noscript>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased">
-    <div id="root"></div>
+    <div id="root">
+      <header class="ti-hdr">
+        <div class="ti-hdr-in">
+          <a href="/"><strong>touristitinerary</strong> CRM</a>
+          <nav class="ti-nav" aria-label="Primary Navigation">
+            <a href="/#features">Features</a>
+            <a href="/how-it-works">How it works</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/founder">Founder</a>
+            <a href="https://crm-touristitinerary.vercel.app/login?tab=register">Start 30-day free trial</a>
+          </nav>
+        </div>
+      </header>
+      <main>
+        <section class="ti-shell ti-hero">
+          <div>
+            <span class="ti-pill">Free India Travel Agency CRM · touristitinerary</span>
+            <h1 class="ti-h1">
+              <span>Build tour itineraries in 2 mins.</span>
+              <span class="ti-accent">Send WhatsApp PDF quotes.</span>
+            </h1>
+            <p>
+              Free India travel agency CRM on touristitinerary for leads, tour itineraries, hotel and cab rates, branded WhatsApp PDF quotes and GST invoices. No Excel, no copy-paste, no late replies to the customer.
+            </p>
+            <div class="ti-cta-row">
+              <a class="ti-btn-pri" href="https://crm-touristitinerary.vercel.app/login?tab=register">Start 30-day free trial</a>
+              <a class="ti-btn-sec" href="/pricing">View transparent pricing</a>
+            </div>
+            <p>30-day full-access free trial · Yearly plan ₹6,000/yr · Your data stays in your own Google Drive</p>
+          </div>
+        </section>
+
+        <section class="ti-sec" id="audience">
+          <h2>Who is this India travel agency CRM for?</h2>
+          <div class="ti-grid">
+            <article class="ti-card"><h3>Tour operators</h3><p>Run group and custom India tour packages with a small operations team.</p></article>
+            <article class="ti-card"><h3>DMCs</h3><p>Manage multiple Indian destinations, hotel contracts, and cab drivers cleanly.</p></article>
+            <article class="ti-card"><h3>Small travel agencies</h3><p>Replace scattered Excel sheets and WhatsApp notes with one dedicated travel CRM.</p></article>
+            <article class="ti-card"><h3>Freelance travel agents</h3><p>Respond faster with branded A4 PDF tour itineraries and itemized GST invoices.</p></article>
+          </div>
+        </section>
+
+        <section class="ti-sec" id="features">
+          <h2>A day with touristitinerary travel agency CRM</h2>
+          <p>How an Indian customer inquiry moves from first WhatsApp message to tour itineraries, PDF quotes, booking ledger, and GST invoice:</p>
+          <div class="ti-grid">
+            <article class="ti-card"><h3>1. Capture inquiry</h3><p>Log client name, mobile, travel dates, PAX count, and destination in seconds.</p></article>
+            <article class="ti-card"><h3>2. Auto-build quote</h3><p>Pick a saved destination circuit; hotel nights, cab transfers, and margin total automatically.</p></article>
+            <article class="ti-card"><h3>3. Edit &amp; send WhatsApp PDF</h3><p>Fine-tune itinerary copy or markup, export branded A4 PDF in 24+ templates, and share on WhatsApp.</p></article>
+            <article class="ti-card"><h3>4. Track follow-ups</h3><p>Keep inquiries, quoted statuses, advance payments, and reminders organized.</p></article>
+            <article class="ti-card"><h3>5. Confirm &amp; issue vouchers</h3><p>Record supplier rates, payment receipts, and hotel/cab confirmation vouchers.</p></article>
+            <article class="ti-card"><h3>6. GST invoices &amp; incentives</h3><p>Generate CGST, SGST, or IGST tax invoices and staff commission slips automatically.</p></article>
+          </div>
+        </section>
+
+        <section class="ti-sec" id="destinations">
+          <h2>Pan-India tour itineraries and hotel rates covered</h2>
+          <p>Ready circuit masters across Sikkim, Darjeeling, Kalimpong, Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Rajasthan, Goa, Kerala, Meghalaya, Arunachal Pradesh, and Andaman &amp; Nicobar Islands.</p>
+        </section>
+
+        <section class="ti-sec" id="pricing">
+          <h2>Transparent CRM pricing. Try free before you pay.</h2>
+          <div class="ti-grid">
+            <article class="ti-card"><h3>Free Trial — ₹0 / 30 days</h3><p>Full CRM workspace, 24+ branded A4 PDF quote templates, OTP verification, zero auto-charge.</p></article>
+            <article class="ti-card"><h3>Yearly Plan — ₹6,000 / year</h3><p>Save 75% vs monthly billing (₹500/month effective). Unlimited leads, GST invoices, and team support.</p></article>
+            <article class="ti-card"><h3>Monthly Plan — ₹2,000 / month</h3><p>Flexible monthly billing for seasonal Indian tour operations. Full plan details on <a href="/pricing">/pricing</a>.</p></article>
+          </div>
+        </section>
+
+        <section class="ti-sec" id="trust-signals">
+          <h2>Verified Architecture, Founder &amp; Trust Signals</h2>
+          <div class="ti-grid">
+            <article class="ti-card">
+              <h3>Founder: Tafazzul Aman</h3>
+              <p>Built and maintained transparently for Indian tour operators. <a href="/founder">Read the founder story</a>.</p>
+            </article>
+            <article class="ti-card">
+              <h3>Verified OTP Onboarding</h3>
+              <p>Every agency workspace requires genuine Gmail verification and OTP checks via <strong>supportitinerary@gmail.com</strong>.</p>
+            </article>
+            <article class="ti-card">
+              <h3>Client-Owned Google Cloud Drive</h3>
+              <p>Agencies keep complete ownership of leads, hotel rates, and client data inside their Google Workspace / Drive storage.</p>
+            </article>
+            <article class="ti-card">
+              <h3>Browser-Side Zero-Retention PDFs</h3>
+              <p>Branded A4 PDF quotes and CGST/SGST/IGST tax invoices render locally in your browser without server retention. See our <a href="/privacy-policy">Privacy Policy</a> and <a href="/terms-and-conditions">Terms &amp; Refund Policy</a>.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="ti-sec" id="faq">
+          <h2>Frequently asked questions about touristitinerary CRM</h2>
+          <dl>
+            <dt><strong>How much does touristitinerary CRM cost after the 30-day free trial?</strong></dt>
+            <dd>Start with a full 30-day ₹0 free trial, then continue on ₹6,000/year or ₹2,000/month. Visit <a href="/pricing">/pricing</a> for full details.</dd>
+            <dt><strong>Does touristitinerary generate branded WhatsApp PDF quotes and GST invoices?</strong></dt>
+            <dd>Yes. Generate 24+ branded A4 tour itinerary PDF styles with your logo and CGST/SGST/IGST compliant invoices in seconds.</dd>
+            <dt><strong>Who owns my travel agency data?</strong></dt>
+            <dd>Your travel agency owns 100% of its data, stored securely in your Google Drive / Sheets workspace with one-click CSV export.</dd>
+          </dl>
+        </section>
+      </main>
+      <footer class="ti-ftr">
+        <div class="ti-shell">
+          <p><strong>touristitinerary</strong> — Free India Travel Agency CRM &amp; Tour Itinerary Software. Support: <a href="mailto:supportitinerary@gmail.com">supportitinerary@gmail.com</a></p>
+          <p>
+            <a href="/pricing">Pricing</a> ·
+            <a href="/how-it-works">How it works</a> ·
+            <a href="/founder">Founder</a> ·
+            <a href="/contact">Contact</a> ·
+            <a href="/privacy-policy">Privacy Policy</a> ·
+            <a href="/terms-and-conditions">Terms &amp; Conditions</a>
+          </p>
+        </div>
+      </footer>
+    </div>
   </body>
 </html>

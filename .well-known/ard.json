@@ -1,0 +1,41 @@
+{
+  "@context": "https://agenticresourcediscovery.org/context/v1",
+  "entries": [
+    {
+      "identifier": "urn:air:touristitinerary.vercel.app:app:crm-portal",
+      "displayName": "touristitinerary Free India Travel Agency CRM",
+      "type": "text/html",
+      "url": "https://touristitinerary.vercel.app/",
+      "representativeQueries": [
+        "Free India travel agency CRM software",
+        "Build Sikkim or Darjeeling tour itinerary in 2 minutes",
+        "Generate branded A4 PDF travel quotes on WhatsApp",
+        "Travel CRM with Google Drive backup and GST billing"
+      ],
+      "trustManifest": {
+        "identity": "did:web:touristitinerary.vercel.app"
+      }
+    },
+    {
+      "identifier": "urn:air:touristitinerary.vercel.app:page:pricing",
+      "displayName": "touristitinerary CRM Pricing & 30-Day Free Trial",
+      "type": "text/html",
+      "url": "https://touristitinerary.vercel.app/pricing",
+      "representativeQueries": [
+        "How much does touristitinerary travel CRM cost in India",
+        "30 day free trial travel agency software pricing",
+        "Monthly and yearly travel CRM plans in INR"
+      ]
+    },
+    {
+      "identifier": "urn:air:touristitinerary.vercel.app:docs:llms",
+      "displayName": "touristitinerary Documentation Map (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://touristitinerary.vercel.app/llms.txt",
+      "representativeQueries": [
+        "Read touristitinerary CRM capabilities and destination guides",
+        "Explore Indian travel circuits supported by touristitinerary"
+      ]
+    }
+  ]
+}

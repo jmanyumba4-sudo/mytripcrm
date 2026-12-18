@@ -5,3 +5,4 @@ Disallow: /supertravelagency/super-admin
 Disallow: /api/
 
 Sitemap: https://touristitinerary.vercel.app/sitemap.xml
+Agentmap: https://touristitinerary.vercel.app/.well-known/ard.json
