@@ -1,8 +1,8 @@
 {
-  "name": "Super Travel — Super Travel Agency CRM",
-  "short_name": "Super Travel",
-  "description": "Travel Agency Management & Automatic Tour Quotation System by Tafazzul Aman. Covers Sikkim, Darjeeling & Pan-India.",
-  "start_url": "/supertravelagency",
+  "name": "touristitinerary.vercel.app — Tourist Itinerary CRM",
+  "short_name": "Tourist Itinerary",
+  "description": "Indian travel agency CRM, tour itinerary builder, and PDF quotation software on touristitinerary.vercel.app.",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#0f172a",
