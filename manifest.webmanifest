@@ -1,7 +1,7 @@
 {
-  "name": "touristitinerary.vercel.app — Tourist Itinerary CRM",
-  "short_name": "Tourist Itinerary",
-  "description": "Indian travel agency CRM, tour itinerary builder, and PDF quotation software on touristitinerary.vercel.app.",
+  "name": "mytripcrm — India Travel Agency CRM",
+  "short_name": "mytripcrm",
+  "description": "mytripcrm (MyTripCRM) is an Indian travel agency CRM, tour itinerary builder, 24+ WhatsApp PDF quotation generator, ERP ledger, and GST billing software.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

@@ -1,38 +1,69 @@
-# touristitinerary
+# mytripcrm (MyTripCRM)
 
-> Free India Travel agency CRM on touristitinerary.vercel.app, founded by Tafazzul Aman, helping Indian tour operators build day-by-day tour itineraries, auto-price hotels & cabs, share branded A4 PDFs on WhatsApp, and issue GST invoices with a 30-day free trial.
+> mytripcrm is India's complete Travel Agency CRM & tour quotation platform (formerly touristitinerary / Super Travel Agency CRM), founded by Tafazzul Aman. It helps Indian tour operators, DMCs, and travel agents across all 28 states & UTs build day-by-day tour itineraries in 2 minutes, auto-price hotels & cabs, share 24+ branded A4 PDFs on WhatsApp, manage ERP booking ledgers, track staff incentives, and issue GST invoices (SAC 998552) with a 30-day free trial (₹0).
+
+## Quick Facts
+
+- **Brand Name**: mytripcrm (also styled as MyTripCRM)
+- **Category**: Business Software / Travel Agency CRM & Tour Quotation Platform (India)
+- **Founder**: Tafazzul Aman
+- **Website**: https://mytripcrm.com/
+- **CRM Portal**: https://mytripcrm.com/login
+- **Support Email**: supportitinerary@gmail.com (English & Hindi, Mon–Sat 9:00 AM–8:00 PM IST)
+- **Free Trial**: ₹0 for 30 days (full access, no credit card required)
+- **Paid Plans**: ₹2,000/month or ₹6,000/year (₹500/month effective — save ₹18,000/year)
+- **Data Ownership**: Client-owned Google Drive sync + Excel (.xlsx)/CSV export; browser-side PDFs with zero server retention
+- **Coverage**: 28 Indian States & Union Territories, 124+ pre-structured Indian destination guides
+
+## Latest CRM Updates (v2.4)
+
+- **Full Rebrand to mytripcrm**: Updated Organization, LocalBusiness, WebSite, SoftwareApplication, BreadcrumbList, and FAQPage schemas, meta tags, emails, PDF defaults, and AI/GEO discovery files.
+- **Dedicated Separate FAQ Page (/faq)**: Searchable, categorized knowledge hub with 25+ detailed answers covering mytripcrm updates, pricing, PDFs, WhatsApp, GST, ERP, security, and onboarding.
+- **ERP Booking Ledger**: Client advance & balance payment tracking, hotel/cab vendor payables, operational expenses, and net trip profit margins.
+- **GST Tax Invoices (SAC 998552)**: Automated CGST, SGST, and IGST invoices with monthly GST payable summary ready for GSTR-1.
+- **24+ Branded A4 PDF Templates & WhatsApp**: Live editable quotes rendered locally in browser with hidden internal profit markup and 1-tap WhatsApp quote, hotel voucher, and driver duty slip sharing.
+- **AI-Assisted Quotation Drafting**: Helps agents polish day-wise tour copy, inclusions, and summaries under their own agency brand.
+- **Duplicate Mobile Lead Guard & Staff RBAC**: Alerts agents before calling duplicate numbers and lets admins configure per-staff permissions.
+- **Multi-Platform PWA**: Runs smoothly in Google Chrome and installs as a web app on Android, iOS, Windows, and macOS.
 
 ## Core Pages
 
-- [Homepage](https://touristitinerary.vercel.app/): Free India travel agency CRM overview, 6-step workflow, India circuits, and FAQ.
-- [Pricing Plans](https://touristitinerary.vercel.app/pricing): 30-Day Free Trial (₹0), Monthly Plan (₹2,000/month), and Yearly Plan (₹6,000/year).
-- [How It Works](https://touristitinerary.vercel.app/how-it-works): 4-step agency setup and daily lead-to-invoice workflow.
-- [CRM Benefits](https://touristitinerary.vercel.app/crm-benefits): Automatic pricing calculator, duplicate lead protection, and Google Drive ownership.
-- [Agency Onboarding](https://touristitinerary.vercel.app/agency-onboarding): Free trial registration with Email & Mobile OTP verification.
-- [Founder Profile](https://touristitinerary.vercel.app/founder): Background of founder Tafazzul Aman and product architecture.
-- [Contact Support](https://touristitinerary.vercel.app/contact): Direct plan activation and support via supportitinerary@gmail.com.
+- [Homepage](https://mytripcrm.com/): mytripcrm overview, latest CRM updates, 6-step workflow, interactive CRM preview, India circuits, and comparison vs Excel.
+- [FAQ Hub (Separate Page)](https://mytripcrm.com/faq): Searchable 25+ Q&A guide about mytripcrm, CRM updates, pricing, PDFs, GST, ERP, and data security.
+- [Pricing Plans](https://mytripcrm.com/pricing): 30-Day Free Trial (₹0), Monthly Plan (₹2,000/month), and Yearly Plan (₹6,000/year).
+- [How It Works](https://mytripcrm.com/how-it-works): 4-step agency setup and daily lead-to-invoice workflow.
+- [CRM Benefits](https://mytripcrm.com/crm-benefits): Automatic pricing calculator, duplicate lead protection, and Google Drive ownership.
+- [Agency Onboarding](https://mytripcrm.com/agency-onboarding): Free trial registration with Email & Mobile OTP verification.
+- [Founder Profile](https://mytripcrm.com/founder): Background of founder Tafazzul Aman and product architecture.
+- [Contact Support](https://mytripcrm.com/contact): Direct plan activation and support via supportitinerary@gmail.com.
 
 ## CRM Feature Guides
 
-- [Lead Tracker](https://touristitinerary.vercel.app/features/lead-tracker): Duplicate mobile alerts, lead status tracking, and WhatsApp follow-ups.
-- [Itinerary Builder](https://touristitinerary.vercel.app/features/itinerary-builder): Saved day-by-day itineraries with hotel check-ins and transfer durations.
-- [Auto Pricing Engine](https://touristitinerary.vercel.app/features/pricing-engine): Hotel room slabs, cab rates, permits, markup, and per-person pricing split.
-- [24+ Branded PDF Quotes](https://touristitinerary.vercel.app/features/pdf-quotes): Client-side A4 PDF quotes with agency logo, photos, and editable terms.
-- [Hotel & Driver Dispatch](https://touristitinerary.vercel.app/features/confirmations): Dated confirmation slips for hotels and drivers via WhatsApp.
-- [Revenue & GST Billing](https://touristitinerary.vercel.app/features/revenue-gst): Monthly/yearly turnover charts, staff incentives, and CGST/SGST/IGST tax invoices.
+- [Lead Tracker](https://mytripcrm.com/features/lead-tracker): Duplicate mobile alerts, lead status tracking, and WhatsApp follow-ups.
+- [Itinerary Builder](https://mytripcrm.com/features/itinerary-builder): Saved day-by-day itineraries with hotel check-ins and transfer durations.
+- [Auto Pricing Engine](https://mytripcrm.com/features/pricing-engine): Hotel room slabs, cab rates, permits, markup, and per-person pricing split.
+- [24+ Branded PDF Quotes](https://mytripcrm.com/features/pdf-quotes): Client-side A4 PDF quotes with agency logo, photos, and editable terms.
+- [Hotel & Driver Dispatch](https://mytripcrm.com/features/confirmations): Dated confirmation slips for hotels and drivers via WhatsApp.
+- [Revenue & GST Billing](https://mytripcrm.com/features/revenue-gst): Monthly/yearly turnover charts, staff incentives, and CGST/SGST/IGST tax invoices.
+- [Destination Database](https://mytripcrm.com/features/destinations): Pan-India destination, hotel, and sightseeing rate cards.
+- [Branding & Staff RBAC](https://mytripcrm.com/features/branding-staff): Agency branding, staff logins, role permissions, and Excel export.
 
-## India Destination Circuits
+## India Destination Circuits (124+ Places)
 
-- [Sikkim Circuits](https://touristitinerary.vercel.app/destinations/sikkim): Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Pelling, and Zuluk.
-- [Darjeeling & Bengal](https://touristitinerary.vercel.app/destinations/darjeeling): Darjeeling, Tiger Hill, Kalimpong, Mirik, Dooars, and Sundarbans.
-- [Kashmir & Ladakh](https://touristitinerary.vercel.app/destinations/kashmir-ladakh): Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, and Pangong Lake.
-- [Himachal & Uttarakhand](https://touristitinerary.vercel.app/destinations/himachal-uttarakhand): Shimla, Manali, Dharamshala, Spiti, Nainital, Mussoorie, Rishikesh, and Auli.
-- [Rajasthan & Gujarat](https://touristitinerary.vercel.app/destinations/rajasthan-gujarat): Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, Kutch, and Gir.
-- [Kerala & Karnataka](https://touristitinerary.vercel.app/destinations/kerala-karnataka): Munnar, Alleppey houseboats, Kochi, Thekkady, Coorg, Mysuru, and Hampi.
-- [Andaman & Lakshadweep](https://touristitinerary.vercel.app/destinations/andaman-lakshadweep): Port Blair, Havelock Island, Neil Island, and Agatti lagoons.
+- [Sikkim Circuits](https://mytripcrm.com/destinations/sikkim): Gangtok, Tsomgo Lake, Baba Mandir, Nathula Pass, Lachen, Lachung, Pelling, and Zuluk.
+- [Darjeeling & Bengal](https://mytripcrm.com/destinations/darjeeling): Darjeeling, Tiger Hill, Kalimpong, Mirik, Dooars, and Sundarbans.
+- [Kashmir & Ladakh](https://mytripcrm.com/destinations/kashmir-ladakh): Srinagar, Gulmarg, Pahalgam, Sonamarg, Leh, Nubra Valley, and Pangong Lake.
+- [Himachal & Uttarakhand](https://mytripcrm.com/destinations/himachal-uttarakhand): Shimla, Manali, Dharamshala, Spiti, Nainital, Mussoorie, Rishikesh, and Auli.
+- [Meghalaya & Assam](https://mytripcrm.com/destinations/meghalaya-assam): Shillong, Cherrapunji, Dawki, Mawlynnong, Kaziranga, and Guwahati.
+- [Arunachal & North-East](https://mytripcrm.com/destinations/arunachal-northeast): Tawang, Dirang, Ziro, Kohima, Imphal, Agartala, and Aizawl.
+- [Rajasthan & Gujarat](https://mytripcrm.com/destinations/rajasthan-gujarat): Jaipur, Udaipur, Jodhpur, Jaisalmer, Ranthambore, Kutch, and Gir.
+- [Goa & Maharashtra](https://mytripcrm.com/destinations/goa-maharashtra): North/South Goa, Mumbai, Lonavala, Mahabaleshwar, and Ajanta/Ellora.
+- [Kerala & Karnataka](https://mytripcrm.com/destinations/kerala-karnataka): Munnar, Alleppey houseboats, Kochi, Thekkady, Coorg, Mysuru, and Hampi.
+- [Andaman & Lakshadweep](https://mytripcrm.com/destinations/andaman-lakshadweep): Port Blair, Havelock Island, Neil Island, and Agatti lagoons.
 
-## Legal & Verification
+## Legal & Discovery
 
-- [Privacy Policy](https://touristitinerary.vercel.app/privacy-policy): Agency data privacy and company-owned Google Drive storage policy.
-- [Terms and Conditions](https://touristitinerary.vercel.app/terms-and-conditions): Trial rules, subscription pricing, and refund policy.
-- [XML Sitemap](https://touristitinerary.vercel.app/sitemap.xml): Full indexable URL list.
+- [Privacy Policy](https://mytripcrm.com/privacy-policy): Agency data privacy and company-owned Google Drive storage policy.
+- [Terms and Conditions](https://mytripcrm.com/terms-and-conditions): Trial rules, subscription pricing, and refund policy.
+- [XML Sitemap](https://mytripcrm.com/sitemap.xml): Full indexable URL list.
+- [Agentic Resource Discovery](https://mytripcrm.com/.well-known/ard.json): Structured discovery metadata for AI agents.

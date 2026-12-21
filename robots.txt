@@ -4,5 +4,34 @@ Disallow: /superadmin
 Disallow: /supertravelagency/super-admin
 Disallow: /api/
 
-Sitemap: https://touristitinerary.vercel.app/sitemap.xml
-Agentmap: https://touristitinerary.vercel.app/.well-known/ard.json
+# Explicit AI & Generative Search Crawlers (AIO / GEO) for mytripcrm
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://mytripcrm.com/sitemap.xml
+Agentmap: https://mytripcrm.com/.well-known/ard.json
+# LLMs & AI Context: https://mytripcrm.com/llms.txt
