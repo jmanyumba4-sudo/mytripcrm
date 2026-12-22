@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /superadmin
-Disallow: /supertravelagency/super-admin
 Disallow: /api/
 
 # Explicit AI & Generative Search Crawlers (AIO / GEO) for mytripcrm
